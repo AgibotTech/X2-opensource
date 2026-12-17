@@ -1,0 +1,20 @@
+[submodule "slam"]
+	path = slam
+	url = https://github.com/AgibotTech/X2-SLAM.git
+	branch = main
+[submodule "pnc"]
+	path = pnc
+	url = https://github.com/AgibotTech/X2-PNC.git
+	branch = main
+[submodule "perception"]
+	path = perception
+	url = https://github.com/AgibotTech/X2-perception.git
+	branch = main
+[submodule "mc-rl"]
+	path = mc-rl
+	url = https://github.com/AgibotTech/mc-rl.git
+	branch = main
+[submodule "x2_rl_deploy"]
+	path = x2_rl_deploy
+	url = https://github.com/AgibotTech/x2_rl_deploy.git
+	branch = main
