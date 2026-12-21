@@ -26,3 +26,7 @@
 	path = interaction-pc
 	url = https://github.com/AgibotTech/x2-interaction-pc.git
 	branch = main
+[submodule "sonic"]
+	path = sonic
+	url = https://github.com/AgibotTech/x2-sonic.git
+	branch = main

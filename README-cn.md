@@ -13,6 +13,7 @@
 | x2_rl_deploy | [`x2_rl_deploy`](x2_rl_deploy/) | MuJoCo 仿真部署：运行舞蹈策略、手柄控制与 ONNX 策略替换 |
 | 交互机器人端 | [`interaction-robot`](interaction-robot/) | 机器人端语音交互：本地唤醒与降噪、回声消除、语音活动检测，把待推理音频送往 PC 再经 ROS 播放 |
 | 交互 PC 端 | [`interaction-pc`](interaction-pc/) | PC 推理服务：语音识别与合成、声纹与分离、知识库、视觉理解，以及 Dashboard 诊断 |
+| SONIC 遥操作 | [`sonic`](sonic/) | 基于 Pico 头显的全身遥操作：本地 MuJoCo 仿真与 X2 T2D5 实机遥操作，含 KPlanner 与 45K-dual Tracker |
 
 ### 交互模块互相依赖
 
@@ -37,6 +38,8 @@ git submodule update --init --recursive
 ```
 
 各模块的依赖、构建与使用方式见对应目录的 `README-cn.md`。
+
+`sonic` 通过 Git LFS 存放大文件运行时资源，克隆前请先安装 [Git LFS](https://git-lfs.com/)（`git lfs install`），否则该目录只会得到指针文件而无法运行。其余模块不含 LFS 文件。
 
 ## 许可证
 
