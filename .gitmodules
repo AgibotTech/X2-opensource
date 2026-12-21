@@ -18,3 +18,11 @@
 	path = x2_rl_deploy
 	url = https://github.com/AgibotTech/x2_rl_deploy.git
 	branch = main
+[submodule "interaction-robot"]
+	path = interaction-robot
+	url = https://github.com/AgibotTech/x2-interaction-robot.git
+	branch = main
+[submodule "interaction-pc"]
+	path = interaction-pc
+	url = https://github.com/AgibotTech/x2-interaction-pc.git
+	branch = main

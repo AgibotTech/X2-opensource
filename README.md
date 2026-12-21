@@ -11,6 +11,18 @@ This repository collects the open-source modules for Lingxi X2 as Git submodules
 | Perception | [`perception`](perception/) | Stereo perception: depth estimation, local elevation maps, occupancy grids, and YOLO semantic segmentation |
 | mc-rl | [`mc-rl`](mc-rl/) | End-to-end RL locomotion: Isaac Lab training, MuJoCo Sim2Sim validation, and ROS 2 on-robot deployment |
 | x2_rl_deploy | [`x2_rl_deploy`](x2_rl_deploy/) | MuJoCo simulation deployment: run the dance policy, joystick control, and ONNX policy replacement |
+| Interaction robot | [`interaction-robot`](interaction-robot/) | On-robot voice interaction: local wake word, noise suppression, echo cancellation, and VAD; sends audio to the PC and plays replies over ROS |
+| Interaction PC | [`interaction-pc`](interaction-pc/) | PC inference services: ASR and TTS, speaker embeddings and separation, knowledge base, vision, and a diagnostics Dashboard |
+
+### The interaction modules depend on each other
+
+`interaction-robot` (robot side) and `interaction-pc` (PC side) form one voice interaction system and must be deployed as a pair; neither alone completes the dialogue pipeline:
+
+- **Split of work**: the robot side captures audio, cancels echo, suppresses noise, detects the wake word, and plays replies; the PC side runs recognition, speaker embeddings, separation, the knowledge base, vision, and LLM inference.
+- **Connection**: the robot calls the PC services over token-authenticated HTTP.
+- **Both required**: the robot side alone has no inference services to call; the PC side alone has no device to start a session.
+- **Hardware**: the robot side runs on the Lingxi X2 PC2 (Jetson Orin NX); the PC side needs a dedicated GPU host (24 GB VRAM, 32 GB RAM, 120 GB disk).
+- **Version alignment**: both repositories are released in step on `main`; mixing versions is not guaranteed to be interface-compatible.
 
 ## Getting started
 
