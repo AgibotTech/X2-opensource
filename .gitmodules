@@ -30,3 +30,7 @@
 	path = sonic
 	url = https://github.com/AgibotTech/x2-sonic.git
 	branch = main
+[submodule "X2-supermimic"]
+	path = X2-supermimic
+	url = https://github.com/AgibotTech/X2-supermimic.git
+	branch = main
