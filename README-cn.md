@@ -14,6 +14,7 @@
 | 交互机器人端 | [`interaction-robot`](interaction-robot/) | 机器人端语音交互：本地唤醒与降噪、回声消除、语音活动检测，把待推理音频送往 PC 再经 ROS 播放 |
 | 交互 PC 端 | [`interaction-pc`](interaction-pc/) | PC 推理服务：语音识别与合成、声纹与分离、知识库、视觉理解，以及 Dashboard 诊断 |
 | SONIC 遥操作 | [`sonic`](sonic/) | 基于 Pico 头显的全身遥操作：本地 MuJoCo 仿真与 X2 T2D5 实机遥操作，含 KPlanner 与 45K-dual Tracker |
+| X2 SuperMimic | [`X2-supermimic`](X2-supermimic/) | 人体动捕重定向、模仿策略训练和 MuJoCo 仿真验证，仅用于仿真，不提供真机部署包 |
 
 ### 交互模块互相依赖
 

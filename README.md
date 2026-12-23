@@ -14,6 +14,7 @@ This repository collects the open-source modules for Lingxi X2 as Git submodules
 | Interaction robot | [`interaction-robot`](interaction-robot/) | On-robot voice interaction: local wake word, noise suppression, echo cancellation, and VAD; sends audio to the PC and plays replies over ROS |
 | Interaction PC | [`interaction-pc`](interaction-pc/) | PC inference services: ASR and TTS, speaker embeddings and separation, knowledge base, vision, and a diagnostics Dashboard |
 | SONIC teleoperation | [`sonic`](sonic/) | Pico headset whole-body teleoperation: local MuJoCo simulation and X2 T2D5 real-robot control, with KPlanner and the 45K-dual Tracker |
+| X2 SuperMimic | [`X2-supermimic`](X2-supermimic/) | Human motion capture retargeting, imitation policy training, and MuJoCo validation. Simulation only; no real-robot deployment package. |
 
 ### The interaction modules depend on each other
 
